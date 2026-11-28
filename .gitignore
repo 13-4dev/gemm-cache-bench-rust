@@ -1,0 +1,10 @@
+/target
+/target/
+**/*.rs.bk
+*.pdb
+*.vtune
+*.amplxe
+.vscode/
+.idea/
+__pycache__/
+/venv

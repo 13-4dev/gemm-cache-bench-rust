@@ -1,0 +1,29 @@
+
+
+Elapsed Time:	24.371s CPU Time:	23.918s Total Thread Count:	1 Paused Time:	0s
+
+Top Hotspots Function	Module	CPU Time	% of CPU Time
+vtune_probe::gemm_naive_probe	vtune_probe.exe	10.710s	44.8%
+vtune_probe::gemm_tiled_b64_probe	vtune_probe.exe	6.941s	29.0%
+vtune_probe::gemm_tiled_b128_probe	vtune_probe.exe	5.208s	21.8%
+core::cmp::impls::impl58::lt	vtune_probe.exe	0.725s	3.0%
+core::ptr::non_null::impl15::eq	vtune_probe.exe	0.107s	0.4%
+[Others]	N/A*	0.228s	1.0%
+
+Effective CPU Utilization Histogram Simultaneously Utilized Logical CPUs	Elapsed
+Time	Utilization threshold 0	0.0692017001	Idle 1	24.301309	Poor 2	0	Poor
+3	0	Poor 4	0	Poor 5	0	Poor 6	0	Poor 7	0	Ok 8	0	Ideal
+
+Collection and Platform Info Application Command
+Line:	A:\prog\studi\gemm_cache_bench\target\release\vtune_probe.exe Operating
+System:	Microsoft Windows 10 Computer Name:	DESKTOP-O1E5NRH Result Size:	4.0 MB
+Collection start time:	02:47:18 28/11/2026 UTC Collection stop
+time:	02:47:43 28/11/2026 UTC Collector Type:	User-mode sampling and tracing
+Finalization mode: Fast. If the number of collected samples exceeds the
+threshold, this mode limits the number of processed samples to speed up
+post-processing. CPU Name:	Unknown Frequency:	2.5 GHz Logical CPU Count:	8 Cache
+Allocation Technology Level 2 capability:	not detected Level 3 capability:	not
+detected
+
+CPU Name:	Unknown Frequency:	2.5 GHz Logical CPU Count:	8 Cache Allocation
+Technology Level 2 capability:	not detected Level 3 capability:	not detected
